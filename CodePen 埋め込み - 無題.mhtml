@@ -1,0 +1,1478 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://codepen.io/svlosbmx-the-lessful/embed/yyJNOOq?
+Subject: =?utf-8?Q?CodePen=20=E5=9F=8B=E3=82=81=E8=BE=BC=E3=81=BF=20-=20=E7=84=A1?=
+ =?utf-8?Q?=E9=A1=8C?=
+Date: Tue, 30 Dec 2025 08:01:43 +0900
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--q7kZEctk4bMLSMeZAjjxG1Kt4Tu0t0MrZlke0cW7Jz----"
+
+
+------MultipartBoundary--q7kZEctk4bMLSMeZAjjxG1Kt4Tu0t0MrZlke0cW7Jz----
+Content-Type: text/html
+Content-ID: <frame-B08B896EF3D77F8B09B8D6A060EBD7DF@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://codepen.io/svlosbmx-the-lessful/embed/yyJNOOq?
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/=
+css" href=3D"cid:css-b9a69654-f53d-4c8e-b846-404c90d3f904@mhtml.blink" />
+ =20
+  <meta name=3D"viewport" content=3D"width=3Ddevice-width">
+
+  <title _msttexthash=3D"34298082" _msthash=3D"0">CodePen =E5=9F=8B=E3=82=
+=81=E8=BE=BC=E3=81=BF - =E7=84=A1=E9=A1=8C</title>
+
+  <meta name=3D"csrf-param" content=3D"authenticity_token">
+<meta name=3D"csrf-token" content=3D"-ZKExLQRE1U3IpdlLXLuiW351sh0I7AG5DGntW=
+IhD753XXtXW7ruYQXEa1sf2ZiyafcpfBlLFZLXLtoRJMj0uA">
+
+  <link rel=3D"stylesheet" href=3D"https://cpwebassets.codepen.io/assets/em=
+bed/embed-da56405e631807d22caf1f9488ea8bc56a3c76f26157005872456b8478127a4a.=
+css" media=3D"all">
+
+ =20
+
+  <link rel=3D"stylesheet" href=3D"https://cpwebassets.codepen.io/assets/ed=
+itor/themes/twilight-5624f2aa0a9e5ad3c27da1db150d791e788247e197af02b4cd6db6=
+fbc40f7354.css" media=3D"all">
+
+</head>
+
+<body id=3D"the-body" style=3D"border: 1px solid #555555; --borderWidth: 1p=
+x;" class=3D"codepen-embed-body static results-active">
+
+  <nav class=3D"embed-nav group" id=3D"embed-nav">
+
+  <ul class=3D"code-types">
+
+
+        <li class=3D"code-type">
+          <a id=3D"html-link" href=3D"https://codepen.io/svlosbmx-the-lessf=
+ul/embed/yyJNOOq?#html-box" role=3D"button" aria-pressed=3D"false" _msttext=
+hash=3D"34177" _msthash=3D"1">HTML</a>
+        </li>
+
+
+
+
+
+
+  </ul>
+
+  <ul class=3D"result-button-list">
+    <li class=3D"results results-type">
+      <a id=3D"result-link" href=3D"https://codepen.io/svlosbmx-the-lessful=
+/embed/yyJNOOq?#result-box" class=3D"active" aria-pressed=3D"true" role=3D"=
+button" _msttexthash=3D"5677776" _msthash=3D"2">=E7=B5=90=E6=9E=9C</a>
+    </li>
+    <li>
+      <a href=3D"https://codepen.io/svlosbmx-the-lessful/embed/yyJNOOq?#res=
+ources-link" id=3D"skip-results-iframe-link" _msttexthash=3D"14730924" _mst=
+hash=3D"3">=E7=B5=90=E6=9E=9C=E3=82=92=E3=82=B9=E3=82=AD=E3=83=83=E3=83=97 =
+iframe</a>
+    </li>
+  </ul>
+
+
+    <div class=3D"logo-wrap" id=3D"edit-area">
+
+        <a class=3D"edit-on-codepen" target=3D"_blank" rel=3D"noopener" hre=
+f=3D"https://codepen.io/svlosbmx-the-lessful/pen/yyJNOOq" title=3D"Edit on =
+CodePen">
+            <div class=3D"large-logo">
+    <span id=3D"edit-on-text" class=3D"open-on" _msttexthash=3D"7030959" _m=
+sthash=3D"4">=E8=BF=BD=E8=A8=98</span>
+    <svg id=3D"embed-codepen-logo" xmlns=3D"http://www.w3.org/2000/svg" vie=
+wBox=3D"0 0 138 26" fill=3D"none" stroke=3D"#000" stroke-width=3D"2.3" stro=
+ke-linecap=3D"round" stroke-linejoin=3D"round" role=3D"img" aria-label=3D"=
+=E3=82=B3=E3=83=BC=E3=83=89=E3=83=9A=E3=83=B3" _mstaria-label=3D"88257" _ms=
+tHash=3D"5">
+  <path d=3D"M80 6h-9v14h9m34-14h-9v14h9m-3-7h-6m-28 0h-6m51 7V6l11 14V6M22=
+ 16.7L33 24l11-7.3V9.3L33 2 22 9.3v7.4zm22 0L33 9.3l-11 7.4m0-7.4l11 7.3 11=
+-7.3M33 2v7.3m0 7.4V24m55-10h6c2.2 0 4-1.8 4-4s-1.8-4-4-4h-6v14M15 8c-1.3-1=
+.3-3-2-5-2-4 0-7 3-7 7s3 7 7 7c2 0 3.7-.8 5-2m49-5c0 4-3 7-7 7h-5V6h5c4 0 7=
+ 3 7 7z"></path>
+</svg>
+  </div>
+  <div class=3D"box-logo" _msthidden=3D"1">
+    <svg xmlns=3D"http://www.w3.org/2000/svg" viewBox=3D"20 0 26 26" fill=
+=3D"none" stroke=3D"#000" stroke-linecap=3D"round" stroke-linejoin=3D"round=
+" stroke-width=3D"2.3" role=3D"img" aria-label=3D"Edit on CodePen" _mstHidd=
+en=3D"A" _mstaria-label=3D"217594" _mstHash=3D"6">
+  <path id=3D"icon-codepen-box" d=3D"M22 16.7L33 24l11-7.3V9.3L33 2 22 9.3v=
+7.4zm22 0L33 9.3l-11 7.4m0-7.4l11 7.3 11-7.3M33 2v7.3m0 7.4V24"></path>
+</svg>
+  </div>
+        </a>
+
+   =20
+    </div>
+
+
+</nav>
+
+
+  <div id=3D"output" data-border-style=3D"thin" data-header=3D"true">
+
+
+
+        <div id=3D"html-box" class=3D"code-wrap code-box box " role=3D"regi=
+on" aria-label=3D"HTML" _msthidden=3D"A" _mstaria-label=3D"34177" _msthash=
+=3D"7">
+
+
+          <pre tabindex=3D"0"><code data-lang=3D"htmlmixed" id=3D"actual-ht=
+ml-code" class=3D" cm-s-default">=E2=80=BB=E3=81=93=E3=82=8C=E3=81=AF=E8=A9=
+=90=E6=AC=BA=E4=BD=93=E9=A8=93=E3=81=AE=E3=81=9F=E3=82=81=E3=81=AE=E3=83=9A=
+=E3=83=BC=E3=82=B8=E3=81=A7=E3=81=82=E3=82=8A=E3=80=81=E8=AB=8B=E6=B1=82=E5=
+=86=85=E5=AE=B9=E3=81=AF=E6=9E=B6=E7=A9=BA=E3=81=AE=E3=82=82=E3=81=AE=E3=81=
+=A7=E3=81=99=E3=80=82
+
+<span class=3D"cm-tag cm-bracket">&lt;</span><span class=3D"cm-tag">h1</spa=
+n><span class=3D"cm-tag cm-bracket">&gt;</span>=E7=99=BB=E9=8C=B2=E5=AE=8C=
+=E4=BA=86<span class=3D"cm-tag cm-bracket">&lt;/</span><span class=3D"cm-ta=
+g">h1</span><span class=3D"cm-tag cm-bracket">&gt;</span>
+<span class=3D"cm-tag cm-bracket">&lt;</span><span class=3D"cm-tag">h3</spa=
+n><span class=3D"cm-tag cm-bracket">&gt;</span>=E5=86=99=E7=9C=9F=E3=82=92=
+=E6=92=AE=E3=82=89=E3=81=9B=E3=81=A6=E3=81=84=E3=81=9F=E3=81=A0=E3=81=8D=E3=
+=81=BE=E3=81=97=E3=81=9F<span class=3D"cm-tag cm-bracket">&lt;/</span><span=
+ class=3D"cm-tag">h3</span><span class=3D"cm-tag cm-bracket">&gt;</span>
+<span class=3D"cm-tag cm-bracket">&lt;</span><span class=3D"cm-tag">p</span=
+><span class=3D"cm-tag cm-bracket">&gt;</span>=E3=81=8A=E5=AE=A2=E6=A7=98=
+=E3=81=AE=E4=BC=9A=E5=93=A1=E7=99=BB=E9=8C=B2=E3=81=8C=E6=AD=A3=E5=B8=B8=E3=
+=81=AB=E5=AE=8C=E4=BA=86=E3=81=97=E3=81=BE=E3=81=97=E3=81=9F<span class=3D"=
+cm-tag cm-bracket">&lt;/</span><span class=3D"cm-tag">p</span><span class=
+=3D"cm-tag cm-bracket">&gt;</span>
+<span class=3D"cm-tag cm-bracket">&lt;</span><span class=3D"cm-tag">p</span=
+><span class=3D"cm-tag cm-bracket">&gt;</span>=E6=9C=9F=E9=99=90=E5=86=85=
+=E3=81=AB77777=E5=86=86=E3=81=8A=E6=94=AF=E6=89=95=E3=81=84=E3=81=8F=E3=81=
+=A0=E3=81=95=E3=81=84=E3=80=82<span class=3D"cm-tag cm-bracket">&lt;/</span=
+><span class=3D"cm-tag">p</span><span class=3D"cm-tag cm-bracket">&gt;</spa=
+n>
+<span class=3D"cm-tag cm-bracket">&lt;</span><span class=3D"cm-tag">p</span=
+><span class=3D"cm-tag cm-bracket">&gt;</span>=E3=81=8A=E6=94=AF=E6=89=95=
+=E3=81=84=E3=81=84=E3=81=9F=E3=81=A0=E3=81=91=E3=81=AA=E3=81=84=E5=A0=B4=E5=
+=90=88=E3=80=81=E6=B3=95=E7=9A=84=E5=87=A6=E7=BD=AE=E3=82=92=E3=81=A8=E3=82=
+=89=E3=81=9B=E3=81=A6=E3=81=84=E3=81=9F=E3=81=A0=E3=81=8D=E3=81=BE=E3=81=99=
+=E3=80=82<span class=3D"cm-tag cm-bracket">&lt;/</span><span class=3D"cm-ta=
+g">p</span><span class=3D"cm-tag cm-bracket">&gt;</span>
+<span class=3D"cm-tag cm-bracket">&lt;</span><span class=3D"cm-tag">p</span=
+><span class=3D"cm-tag cm-bracket">&gt;</span>=E6=9C=9F=E9=99=90=E3=81=AF=
+=EF=BC=99=E6=99=82=E9=96=93=E3=81=A7=E3=81=99<span class=3D"cm-tag cm-brack=
+et">&lt;/</span><span class=3D"cm-tag">p</span><span class=3D"cm-tag cm-bra=
+cket">&gt;</span>
+<span class=3D"cm-tag cm-bracket">&lt;</span><span class=3D"cm-tag">div</sp=
+an> <span class=3D"cm-attribute">id</span>=3D<span class=3D"cm-string">"t"<=
+/span><span class=3D"cm-tag cm-bracket">&gt;</span>09:00:00<span class=3D"c=
+m-tag cm-bracket">&lt;/</span><span class=3D"cm-tag">div</span><span class=
+=3D"cm-tag cm-bracket">&gt;</span> <span class=3D"cm-tag cm-bracket">&lt;</=
+span><span class=3D"cm-tag">style</span><span class=3D"cm-tag cm-bracket">&=
+gt;</span> <span class=3D"cm-builtin">#t</span> { <span class=3D"cm-propert=
+y">font-size</span>: <span class=3D"cm-number">64px</span>; <span class=3D"=
+cm-comment">/* =E2=86=90 =E3=81=93=E3=81=93=E3=81=A7=E3=82=B5=E3=82=A4=E3=
+=82=BA=E8=AA=BF=E6=95=B4=EF=BC=81 */</span> <span class=3D"cm-property">fon=
+t-weight</span>: <span class=3D"cm-atom">bold</span>; <span class=3D"cm-pro=
+perty">color</span>: <span class=3D"cm-atom">#0077cc</span>; <span class=3D=
+"cm-property">text-align</span>: <span class=3D"cm-atom">center</span>; <sp=
+an class=3D"cm-property">margin-top</span>: <span class=3D"cm-number">40px<=
+/span>; <span class=3D"cm-property">font-family</span>: <span class=3D"cm-s=
+tring">'Courier New'</span>, <span class=3D"cm-atom">monospace</span>; } <s=
+pan class=3D"cm-tag cm-bracket">&lt;/</span><span class=3D"cm-tag">style</s=
+pan><span class=3D"cm-tag cm-bracket">&gt;</span> <span class=3D"cm-tag cm-=
+bracket">&lt;</span><span class=3D"cm-tag">script</span><span class=3D"cm-t=
+ag cm-bracket">&gt;</span> <span class=3D"cm-keyword">let</span> <span clas=
+s=3D"cm-def">s</span> <span class=3D"cm-operator">=3D</span> <span class=3D=
+"cm-number">32400</span>; <span class=3D"cm-variable">setInterval</span>(<s=
+pan class=3D"cm-variable">_</span> <span class=3D"cm-operator">=3D&gt;</spa=
+n> { <span class=3D"cm-variable">t</span>.<span class=3D"cm-property">textC=
+ontent</span> <span class=3D"cm-operator">=3D</span> [<span class=3D"cm-var=
+iable">s</span><span class=3D"cm-operator">/</span><span class=3D"cm-number=
+">3600</span><span class=3D"cm-operator">|</span><span class=3D"cm-number">=
+0</span>, <span class=3D"cm-variable">s</span><span class=3D"cm-operator">/=
+</span><span class=3D"cm-number">60</span><span class=3D"cm-operator">%</sp=
+an><span class=3D"cm-number">60</span><span class=3D"cm-operator">|</span><=
+span class=3D"cm-number">0</span>, <span class=3D"cm-variable">s</span><spa=
+n class=3D"cm-operator">%</span><span class=3D"cm-number">60</span>] .<span=
+ class=3D"cm-property">map</span>(<span class=3D"cm-def">v</span> <span cla=
+ss=3D"cm-operator">=3D&gt;</span> <span class=3D"cm-variable">String</span>=
+(<span class=3D"cm-variable-2">v</span>).<span class=3D"cm-property">padSta=
+rt</span>(<span class=3D"cm-number">2</span>, <span class=3D"cm-number">0</=
+span>)) .<span class=3D"cm-property">join</span>(<span class=3D"cm-string">=
+':'</span>); <span class=3D"cm-keyword">if</span> (<span class=3D"cm-variab=
+le">s</span><span class=3D"cm-operator">--</span> <span class=3D"cm-operato=
+r">&lt;</span> <span class=3D"cm-number">0</span>) <span class=3D"cm-variab=
+le">s</span> <span class=3D"cm-operator">=3D</span> (<span class=3D"cm-oper=
+ator">+</span><span class=3D"cm-variable">t</span>.<span class=3D"cm-proper=
+ty">textContent</span>.<span class=3D"cm-property">slice</span>(<span class=
+=3D"cm-number">0</span>, <span class=3D"cm-number">2</span>) <span class=3D=
+"cm-operator">+</span> <span class=3D"cm-number">1</span>) <span class=3D"c=
+m-operator">*</span> <span class=3D"cm-number">3600</span>; }, <span class=
+=3D"cm-number">1000</span>); <span class=3D"cm-tag cm-bracket">&lt;/</span>=
+<span class=3D"cm-tag">script</span><span class=3D"cm-tag cm-bracket">&gt;<=
+/span>
+
+<span class=3D"cm-tag cm-bracket">&lt;</span><span class=3D"cm-tag">h2</spa=
+n><span class=3D"cm-tag cm-bracket">&gt;</span>=E3=81=8A=E5=95=8F=E3=81=84=
+=E5=90=88=E3=82=8F=E3=81=9B=E5=85=88<span class=3D"cm-tag cm-bracket">&lt;/=
+</span><span class=3D"cm-tag">h2</span><span class=3D"cm-tag cm-bracket">&g=
+t;</span>
+<span class=3D"cm-tag cm-bracket">&lt;</span><span class=3D"cm-tag">table</=
+span> <span class=3D"cm-attribute">border</span>=3D<span class=3D"cm-string=
+">1</span><span class=3D"cm-tag cm-bracket">&gt;</span>
+  <span class=3D"cm-tag cm-bracket">&lt;</span><span class=3D"cm-tag">tr</s=
+pan><span class=3D"cm-tag cm-bracket">&gt;</span>
+    <span class=3D"cm-tag cm-bracket">&lt;</span><span class=3D"cm-tag">td<=
+/span><span class=3D"cm-tag cm-bracket">&gt;</span>=E9=9B=BB=E8=A9=B1=E7=95=
+=AA=E5=8F=B7<span class=3D"cm-tag cm-bracket">&lt;/</span><span class=3D"cm=
+-tag">td</span><span class=3D"cm-tag cm-bracket">&gt;</span>
+    <span class=3D"cm-tag cm-bracket">&lt;</span><span class=3D"cm-tag">td<=
+/span><span class=3D"cm-tag cm-bracket">&gt;</span>0121-123-456<span class=
+=3D"cm-tag cm-bracket">&lt;/</span><span class=3D"cm-tag">td</span><span cl=
+ass=3D"cm-tag cm-bracket">&gt;</span>
+  <span class=3D"cm-tag cm-bracket">&lt;/</span><span class=3D"cm-tag">tr</=
+span><span class=3D"cm-tag cm-bracket">&gt;</span>
+  <span class=3D"cm-tag cm-bracket">&lt;</span><span class=3D"cm-tag">tr</s=
+pan><span class=3D"cm-tag cm-bracket">&gt;</span>
+    <span class=3D"cm-tag cm-bracket">&lt;</span><span class=3D"cm-tag">td<=
+/span><span class=3D"cm-tag cm-bracket">&gt;</span>=E3=83=A1=E3=83=BC=E3=83=
+=AB=E3=82=A2=E3=83=89=E3=83=AC=E3=82=B9<span class=3D"cm-tag cm-bracket">&l=
+t;/</span><span class=3D"cm-tag">td</span><span class=3D"cm-tag cm-bracket"=
+>&gt;</span>
+    <span class=3D"cm-tag cm-bracket">&lt;</span><span class=3D"cm-tag">td<=
+/span><span class=3D"cm-tag cm-bracket">&gt;</span>ioio@skdjfkd.com<span cl=
+ass=3D"cm-tag cm-bracket">&lt;/</span><span class=3D"cm-tag">td</span><span=
+ class=3D"cm-tag cm-bracket">&gt;</span>
+  <span class=3D"cm-tag cm-bracket">&lt;/</span><span class=3D"cm-tag">tr</=
+span><span class=3D"cm-tag cm-bracket">&gt;</span>
+<span class=3D"cm-tag cm-bracket">&lt;/</span><span class=3D"cm-tag">table<=
+/span><span class=3D"cm-tag cm-bracket">&gt;</span>
+<span class=3D"cm-tag cm-bracket">&lt;</span><span class=3D"cm-tag">h2</spa=
+n><span class=3D"cm-tag cm-bracket">&gt;</span>=E3=81=8A=E6=8C=AF=E8=BE=BC=
+=E5=85=88<span class=3D"cm-tag cm-bracket">&lt;/</span><span class=3D"cm-ta=
+g">h2</span><span class=3D"cm-tag cm-bracket">&gt;</span>
+<span class=3D"cm-tag cm-bracket">&lt;</span><span class=3D"cm-tag">table</=
+span> <span class=3D"cm-attribute">border</span>=3D<span class=3D"cm-string=
+">1</span><span class=3D"cm-tag cm-bracket">&gt;</span>
+  <span class=3D"cm-tag cm-bracket">&lt;</span><span class=3D"cm-tag">tr</s=
+pan><span class=3D"cm-tag cm-bracket">&gt;</span>
+    <span class=3D"cm-tag cm-bracket">&lt;</span><span class=3D"cm-tag">td<=
+/span><span class=3D"cm-tag cm-bracket">&gt;</span>=E9=8A=80=E8=A1=8C=E5=90=
+=8D<span class=3D"cm-tag cm-bracket">&lt;/</span><span class=3D"cm-tag">td<=
+/span><span class=3D"cm-tag cm-bracket">&gt;</span>
+    <span class=3D"cm-tag cm-bracket">&lt;</span><span class=3D"cm-tag">td<=
+/span><span class=3D"cm-tag cm-bracket">&gt;</span>=E8=A9=90=E6=AC=BA=E4=BD=
+=93=E9=A8=93=E9=8A=80=E8=A1=8C<span class=3D"cm-tag cm-bracket">&lt;/</span=
+><span class=3D"cm-tag">td</span><span class=3D"cm-tag cm-bracket">&gt;</sp=
+an>
+  <span class=3D"cm-tag cm-bracket">&lt;/</span><span class=3D"cm-tag">tr</=
+span><span class=3D"cm-tag cm-bracket">&gt;</span>
+  <span class=3D"cm-tag cm-bracket">&lt;</span><span class=3D"cm-tag">tr</s=
+pan><span class=3D"cm-tag cm-bracket">&gt;</span>
+    <span class=3D"cm-tag cm-bracket">&lt;</span><span class=3D"cm-tag">td<=
+/span><span class=3D"cm-tag cm-bracket">&gt;</span>=E5=8F=A3=E5=BA=A7=E7=95=
+=AA=E5=8F=B7<span class=3D"cm-tag cm-bracket">&lt;/</span><span class=3D"cm=
+-tag">td</span><span class=3D"cm-tag cm-bracket">&gt;</span>
+    <span class=3D"cm-tag cm-bracket">&lt;</span><span class=3D"cm-tag">td<=
+/span><span class=3D"cm-tag cm-bracket">&gt;</span>123456<span class=3D"cm-=
+tag cm-bracket">&lt;/</span><span class=3D"cm-tag">td</span><span class=3D"=
+cm-tag cm-bracket">&gt;</span>
+  <span class=3D"cm-tag cm-bracket">&lt;/</span><span class=3D"cm-tag">tr</=
+span><span class=3D"cm-tag cm-bracket">&gt;</span>
+<span class=3D"cm-tag cm-bracket">&lt;/</span><span class=3D"cm-tag">table<=
+/span><span class=3D"cm-tag cm-bracket">&gt;</span>
+<span class=3D"cm-tag cm-bracket">&lt;</span><span class=3D"cm-tag">h2</spa=
+n><span class=3D"cm-tag cm-bracket">&gt;</span>=E3=81=94=E4=BD=BF=E7=94=A8=
+=E3=81=95=E3=82=8C=E3=81=A6=E3=81=84=E3=82=8B=E7=AB=AF=E6=9C=AB<span class=
+=3D"cm-tag cm-bracket">&lt;/</span><span class=3D"cm-tag">h2</span><span cl=
+ass=3D"cm-tag cm-bracket">&gt;</span>
+<span class=3D"cm-tag cm-bracket">&lt;</span><span class=3D"cm-tag">p</span=
+> <span class=3D"cm-attribute">id</span>=3D<span class=3D"cm-string">"d"</s=
+pan><span class=3D"cm-tag cm-bracket">&gt;</span><span class=3D"cm-tag cm-b=
+racket">&lt;/</span><span class=3D"cm-tag">p</span><span class=3D"cm-tag cm=
+-bracket">&gt;</span> <span class=3D"cm-tag cm-bracket">&lt;</span><span cl=
+ass=3D"cm-tag">script</span><span class=3D"cm-tag cm-bracket">&gt;</span> <=
+span class=3D"cm-variable">d</span>.<span class=3D"cm-property">textContent=
+</span> <span class=3D"cm-operator">=3D</span> <span class=3D"cm-variable">=
+navigator</span>.<span class=3D"cm-property">userAgent</span>; <span class=
+=3D"cm-tag cm-bracket">&lt;/</span><span class=3D"cm-tag">script</span><spa=
+n class=3D"cm-tag cm-bracket">&gt;</span>
+<span class=3D"cm-tag cm-bracket">&lt;</span><span class=3D"cm-tag">meta</s=
+pan> <span class=3D"cm-attribute">name</span>=3D<span class=3D"cm-string">"=
+robots"</span> <span class=3D"cm-attribute">content</span>=3D<span class=3D=
+"cm-string">"noindex, nofollow"</span><span class=3D"cm-tag cm-bracket">&gt=
+;</span>
+
+
+
+
+
+
+
+
+</code></pre>
+
+        </div>
+
+
+
+
+
+
+
+    <div id=3D"result-box" class=3D"code-box active zoom-1" role=3D"region"=
+ aria-label=3D"=E7=B5=90=E6=9E=9C" _mstaria-label=3D"80171" _msthash=3D"8">
+
+
+  <iframe allow=3D"accelerometer *; ambient-light-sensor *; camera *; displ=
+ay-capture *; encrypted-media *; geolocation *; gyroscope *; microphone *; =
+midi *; payment *; serial *; vr *; web-share *; xr-spatial-tracking *" allo=
+wfullscreen=3D"true" allowpaymentrequest=3D"true" allowtransparency=3D"true=
+" class=3D"result-iframe  " frameborder=3D"0" id=3D"result-iframe" loading=
+=3D"lazy" name=3D"CodePen Preview for Untitled" sandbox=3D"allow-downloads =
+allow-forms allow-modals allow-pointer-lock allow-popups allow-popups-to-es=
+cape-sandbox allow-presentation allow-same-origin allow-scripts allow-top-n=
+avigation-by-user-activation" scrolling=3D"yes" title=3D"CodePen Preview fo=
+r Untitled" data-src=3D"https://codepen.io/svlosbmx-the-lessful/fullembedgr=
+id/yyJNOOq?animations=3Drun&amp;type=3Dembed" src=3D"cid:frame-AA366D77F7E2=
+AACE639A9725B440F20E@mhtml.blink">
+  </iframe>
+
+
+</div>
+
+
+    <div id=3D"about-box" _msthidden=3D"2">
+
+  <div class=3D"about-container" _msthidden=3D"2">
+
+
+    <div class=3D"about-user" _msthidden=3D"2">
+
+        <a href=3D"https://codepen.io/svlosbmx-the-lessful" target=3D"_blan=
+k" rel=3D"noopener"><img src=3D"https://assets.codepen.io/t-1/user-default-=
+avatar.jpg?fit=3Dcrop&amp;format=3Dauto&amp;height=3D256&amp;version=3D0&am=
+p;width=3D256" loading=3D"lazy" alt=3D"" class=3D"about-image"></a>
+
+      <div class=3D"about-user-info" _msthidden=3D"2">
+
+
+        <p _msttexthash=3D"20346638" _msthidden=3D"1" _msthash=3D"9">
+          This Pen is owned by <a href=3D"https://codepen.io/svlosbmx-the-l=
+essful" target=3D"_blank" rel=3D"noopener">=E6=82=A0=E9=A6=AC</a> on <a hre=
+f=3D"https://codepen.io/" target=3D"_blank" rel=3D"noopener">CodePen</a>.
+
+        </p>
+
+        <p _msthidden=3D"1">
+          <a href=3D"https://codepen.io/svlosbmx-the-lessful" target=3D"_bl=
+ank" rel=3D"noopener" class=3D"about-user-more" _msttexthash=3D"1335165" _m=
+sthidden=3D"1" _msthash=3D"10">
+          See more by @svlosbmx-the-lessful on CodePen
+          </a>
+        </p>
+
+
+      </div>
+
+    </div>
+
+
+  </div>
+
+</div>
+
+
+    <div id=3D"resources-box" class=3D"resources-box">
+
+  <h3 _msttexthash=3D"5963828" _msthash=3D"11">=E5=A4=96=E9=83=A8CSS</h3>
+    <p _msttexthash=3D"77303018" _msthash=3D"12">=E3=81=93=E3=81=AE=E3=83=
+=9A=E3=83=B3=E3=81=AF=E5=A4=96=E9=83=A8=E3=81=AECSS=E3=83=AA=E3=82=BD=E3=83=
+=BC=E3=82=B9=E3=82=92=E4=B8=80=E5=88=87=E4=BD=BF=E3=81=84=E3=81=BE=E3=81=9B=
+=E3=82=93=E3=80=82</p>
+
+  <h3 _msttexthash=3D"6114615" _msthash=3D"13">=E5=A4=96=E9=83=A8JavaScript=
+</h3>
+    <p _msttexthash=3D"106806986" _msthash=3D"14">=E3=81=93=E3=81=AE=E3=83=
+=9A=E3=83=B3=E3=81=AF=E5=A4=96=E9=83=A8=E3=81=AEJavaScript=E3=83=AA=E3=82=
+=BD=E3=83=BC=E3=82=B9=E3=82=92=E4=B8=80=E5=88=87=E4=BD=BF=E3=81=A3=E3=81=A6=
+=E3=81=84=E3=81=BE=E3=81=9B=E3=82=93=E3=80=82</p>
+
+</div>
+
+
+  </div>
+
+    <footer class=3D"embed-footer" id=3D"embed-footer">
+
+    <button id=3D"resources-link" class=3D"resources-link action-button bot=
+tom left" href=3D"#resources-box" aria-pressed=3D"false" role=3D"button" _m=
+sttexthash=3D"5984485" _msthash=3D"15">=E8=B3=87=E6=96=99</button>
+
+    <ul class=3D"scaling-choices bottom right">
+  <li><button class=3D"action-button" id=3D"zoom-button-1" _msttexthash=3D"=
+26819" _msthash=3D"16">1=C3=97</button></li>
+  <li><button class=3D"action-button" id=3D"zoom-button-05" _msttexthash=3D=
+"43303" _msthash=3D"17">0.5=C3=97</button></li>
+  <li><button class=3D"action-button" id=3D"zoom-button-025" _msttexthash=
+=3D"52637" _msthash=3D"18">0.25=C3=97</button></li>
+</ul>
+
+<button id=3D"rerun-button" class=3D"action-button rerun-button bottom righ=
+t" _msttexthash=3D"8908484" _msthash=3D"19">=E5=86=8D=E6=94=BE=E9=80=81</bu=
+tton>
+
+  </footer>
+
+
+
+ =20
+
+ =20
+
+
+<iframe height=3D"1" width=3D"1" style=3D"position: absolute; top: 0px; lef=
+t: 0px; border: none; visibility: hidden;"></iframe>
+
+</body></html>
+------MultipartBoundary--q7kZEctk4bMLSMeZAjjxG1Kt4Tu0t0MrZlke0cW7Jz----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://cpwebassets.codepen.io/assets/editor/themes/twilight-5624f2aa0a9e5ad3c27da1db150d791e788247e197af02b4cd6db6fbc40f7354.css
+
+@charset "utf-8";
+
+@property --bg-angle { syntax: "<angle>"; inherits: false; initial-value: 0=
+turn; }
+
+@-webkit-keyframes gradient-spin {=20
+  100% { --bg-angle: 1turn; }
+}
+
+@keyframes gradient-spin {=20
+  100% { --bg-angle: 1turn; }
+}
+
+.cm-header { font-weight: bold; }
+
+.cm-strong { font-weight: bold; }
+
+.cm-em { font-style: italic; }
+
+:root { --editor-top-bar-background: rgb(28.35, 28.35, 28.35); --tab-bg: #1=
+d1e22; --tab-border-color: rgb(52.4761904762, 54.2857142857, 61.5238095238)=
+; --resizer-background: var(--editor-top-bar-background); --resizer-border:=
+ rgb(44.91, 44.91, 44.91); }
+
+.CodeMirror-cursor { border-left-color: white !important; }
+
+.cm-fat-cursor .CodeMirror-cursor { opacity: 0.5; background: rgb(19, 255, =
+15) !important; border-left-color: transparent !important; }
+
+.CodeMirror-selected { background: rgba(255, 255, 255, 0.05); }
+
+.CodeMirror-focused .CodeMirror-selected { background: rgba(255, 255, 255, =
+0.1); }
+
+.CodeMirror-matchingbracket { border-bottom: 1px solid rgba(255, 255, 255, =
+0.5); }
+
+.CodeMirror-matchingtag { border-bottom: 1px solid rgba(255, 255, 255, 0.3)=
+; }
+
+.cm-searching { background: black; outline: rgba(255, 255, 255, 0.25) solid=
+ 2px; }
+
+.CodeMirror-hints, .emmet-abbreviation-preview { border: 1px solid rgb(90, =
+95, 115); background: rgb(30, 31, 38); }
+
+.CodeMirror-hint { color: white; }
+
+li.CodeMirror-hint-active { background: rgb(199, 201, 211); color: black; }
+
+.project-editor-warning { background: rgba(255, 255, 255, 0.1); }
+
+.editor-footer { border-top-color: var(--resizer-border, var(--cp-color-6))=
+; }
+
+.cm-keyword { color: rgb(221, 202, 126); }
+
+.cm-atom { color: rgb(221, 202, 126); }
+
+.box-html .cm-atom { color: rgb(150, 179, 138); }
+
+.cm-number { color: rgb(208, 120, 42); }
+
+.cm-unit { color: rgb(208, 120, 42); }
+
+.cm-def { color: rgb(128, 155, 189); }
+
+.cm-variable { color: rgb(221, 202, 126); }
+
+.cm-variable-2 { color: rgb(128, 155, 189); }
+
+.cm-property { color: rgb(154, 130, 151); }
+
+.cm-operator { color: rgb(204, 204, 204); }
+
+.cm-comment { color: rgb(113, 119, 144); }
+
+.cm-string { color: rgb(150, 179, 138); }
+
+.cm-string-2 { color: rgb(150, 179, 138); }
+
+.cm-meta { color: rgb(154, 130, 151); }
+
+.cm-header { color: rgb(255, 100, 0); }
+
+.cm-tag { color: rgb(167, 146, 90); }
+
+.box-css .cm-tag { color: rgb(221, 202, 126); }
+
+.cm-attribute { color: rgb(221, 202, 126); }
+
+.cm-strong { color: rgb(221, 202, 126); }
+
+.cm-em { color: rgb(221, 202, 126); }
+
+.cm-qualifier { color: rgb(221, 202, 126); }
+
+.cm-builtin { color: rgb(221, 202, 126); }
+
+body.editor { background: rgb(29, 30, 34); }
+
+.box.box.box, .editor .top-boxes, .CodeMirror-gutter-wrapper, body.project =
+.editor-pane, body.project .editor { background: rgb(29, 30, 34); }
+
+.box.box.box pre, .editor .top-boxes pre, .CodeMirror-gutter-wrapper pre, b=
+ody.project .editor-pane pre, body.project .editor pre { color: white; }
+
+.CodeMirror-guttermarker-subtle, .CodeMirror-linenumber { color: rgb(52, 54=
+, 62); }
+
+#output pre::-webkit-scrollbar, #output iframe::-webkit-scrollbar { width: =
+10px; height: 10px; }
+
+#output pre::-webkit-scrollbar-thumb, #output iframe::-webkit-scrollbar-thu=
+mb { background: rgb(102, 107, 122); border-radius: 1px; }
+
+#output pre::-webkit-scrollbar-track, #output iframe::-webkit-scrollbar-tra=
+ck { background: transparent; }
+
+#output pre::-webkit-scrollbar-corner, #output iframe::-webkit-scrollbar-co=
+rner { background: transparent; }
+
+@supports not selector(::-webkit-scrollbar) {
+  #output pre, #output iframe { scrollbar-color: rgb(102, 107, 122) transpa=
+rent; scrollbar-width: thin; }
+}
+
+.CodeMirror-simplescroll-horizontal div, .CodeMirror-simplescroll-vertical =
+div { background: rgb(102, 107, 122); }
+------MultipartBoundary--q7kZEctk4bMLSMeZAjjxG1Kt4Tu0t0MrZlke0cW7Jz----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://cpwebassets.codepen.io/assets/embed/embed-da56405e631807d22caf1f9488ea8bc56a3c76f26157005872456b8478127a4a.css
+
+@charset "utf-8";
+
+@property --bg-angle { syntax: "<angle>"; inherits: false; initial-value: 0=
+turn; }
+
+@-webkit-keyframes gradient-spin {=20
+  100% { --bg-angle: 1turn; }
+}
+
+@keyframes gradient-spin {=20
+  100% { --bg-angle: 1turn; }
+}
+
+:root { background: var(--cp-bg); color: var(--cp-color); --cp-sidebar-widt=
+h: 180px; --cp-header-height: 65px; --cp-header-height-small: 53px; --cp-co=
+ntrol-bar-height: 29px; --cp-control-bar-space-between: 1.5rem; --cp-font-f=
+amily: "Lato", "Lucida Grande", "Lucida Sans Unicode", Tahoma,
+    Sans-Serif; --cp-font-family-header: "Telefon Black", Sans-Serif; --cp-=
+font-family-header-alt: "Telefon", Sans-Serif; --cp-font-family-monospace: =
+SFMono-Regular, Consolas, "Liberation Mono", Menlo,
+    monospace; --cp-font-family-editor: var(--cp-font-family-monospace); --=
+cp-box-shadow: 0 6px 12px var(--cp-color-shadow); --cp-button-default-bg: v=
+ar(--cp-button-bg); --cp-button-default-color: var(--cp-button-color); --cp=
+-button-icon: currentColor; --cp-button-border-width: 3px; --cp-button-bord=
+er-radius: 4px; --cp-button-margin-block: 1px; --cp-button-margin-inline: 1=
+0px; --cp-button-padding-inline: 16px; --cp-button-padding-block: 10px; --c=
+p-pen-logo-size: 30px; --cp-pen-header-spacing: calc(var(--cp-pen-sidebar-s=
+pacing) * 1.5); --cp-pen-sidebar-width: 60px; --cp-pen-sidebar-icon-size: 2=
+6px; --cp-pen-sidebar-spacing: 6px; --cp-pen-sidebar-minimal-width: 6px; --=
+cp-pen-panel-spacing: 10px; --cp-pen-bar-height: 45px; --cp-pen-editor-tab-=
+spacing: 1px; }
+
+@media (max-width: 1100px) {
+  :root { --cp-pen-logo-size: 24px; --cp-pen-sidebar-width: 50px; --cp-pen-=
+sidebar-spacing: 4px; --cp-pen-sidebar-icon-size: 24px; --cp-pen-sidebar-mi=
+nimal-width: 6px; --cp-pen-panel-spacing: 6px; }
+}
+
+.CodeMirror { font-family: monospace; height: 300px; direction: ltr; }
+
+.CodeMirror-lines { padding: 4px 0px; }
+
+.CodeMirror pre.CodeMirror-line, .CodeMirror pre.CodeMirror-line-like { pad=
+ding: 0px 4px; }
+
+.CodeMirror-gutters { border-right-width: 1px; border-right-style: solid; w=
+hite-space: nowrap; }
+
+.CodeMirror-linenumber { padding: 0px 3px 0px 5px; min-width: 20px; text-al=
+ign: right; white-space: nowrap; }
+
+.CodeMirror-cursor { border-left-width: 1px; border-left-style: solid; bord=
+er-right: none; width: 0px; }
+
+@-webkit-keyframes blink {=20
+  50% { background-color: transparent; }
+}
+
+@keyframes blink {=20
+  50% { background-color: transparent; }
+}
+
+.cm-tab { display: inline-block; text-decoration: inherit; }
+
+.CodeMirror-rulers { position: absolute; inset: -50px 0px 0px; overflow: hi=
+dden; }
+
+.CodeMirror-ruler { border-left-width: 1px; border-left-style: solid; top: =
+0px; bottom: 0px; position: absolute; }
+
+.CodeMirror { position: relative; overflow: hidden; }
+
+.CodeMirror-scroll { margin-bottom: -30px; margin-right: -30px; padding-bot=
+tom: 30px; height: 100%; outline: none; position: relative; overflow: scrol=
+l !important; }
+
+.CodeMirror-sizer { position: relative; border-right: 30px solid transparen=
+t; }
+
+.CodeMirror-vscrollbar, .CodeMirror-hscrollbar, .CodeMirror-scrollbar-fille=
+r, .CodeMirror-gutter-filler { position: absolute; z-index: 6; display: non=
+e; }
+
+.CodeMirror-vscrollbar { right: 0px; top: 0px; overflow: hidden scroll; }
+
+.CodeMirror-hscrollbar { bottom: 0px; left: 0px; overflow: scroll hidden; }
+
+.CodeMirror-scrollbar-filler { right: 0px; bottom: 0px; }
+
+.CodeMirror-gutter-filler { left: 0px; bottom: 0px; }
+
+.CodeMirror-gutters { position: absolute; left: 0px; top: 0px; min-height: =
+100%; z-index: 3; }
+
+.CodeMirror-gutter { white-space: normal; height: 100%; display: inline-blo=
+ck; vertical-align: top; margin-bottom: -30px; }
+
+.CodeMirror-gutter-wrapper { position: absolute; z-index: 4; background: no=
+ne !important; border: none !important; }
+
+.CodeMirror-gutter-background { position: absolute; top: 0px; bottom: 0px; =
+z-index: 4; }
+
+.CodeMirror-gutter-elt { position: absolute; cursor: default; z-index: 4; }
+
+.CodeMirror-gutter-wrapper ::selection { background-color: transparent; }
+
+.CodeMirror-lines { cursor: text; min-height: 1px; }
+
+.CodeMirror pre.CodeMirror-line, .CodeMirror pre.CodeMirror-line-like { bor=
+der-radius: 0px; border-width: 0px; background: transparent; font-family: i=
+nherit; font-size: inherit; margin: 0px; white-space: pre; overflow-wrap: n=
+ormal; line-height: inherit; color: inherit; z-index: 2; position: relative=
+; overflow: visible; -webkit-tap-highlight-color: transparent; font-variant=
+-ligatures: contextual; }
+
+.CodeMirror-wrap pre.CodeMirror-line, .CodeMirror-wrap pre.CodeMirror-line-=
+like { overflow-wrap: break-word; white-space: pre-wrap; word-break: normal=
+; }
+
+.CodeMirror-linebackground { position: absolute; inset: 0px; z-index: 0; }
+
+.CodeMirror-linewidget { position: relative; z-index: 2; padding: 0.1px; }
+
+.CodeMirror-rtl pre { direction: rtl; }
+
+.CodeMirror-code { outline: none; }
+
+.CodeMirror-scroll, .CodeMirror-sizer, .CodeMirror-gutter, .CodeMirror-gutt=
+ers, .CodeMirror-linenumber { box-sizing: content-box; }
+
+.CodeMirror-measure { position: absolute; width: 100%; height: 0px; overflo=
+w: hidden; visibility: hidden; }
+
+.CodeMirror-cursor { position: absolute; pointer-events: none; }
+
+.CodeMirror-measure pre { position: static; }
+
+div.CodeMirror-cursors { visibility: hidden; position: relative; z-index: 3=
+; }
+
+div.CodeMirror-dragcursors { visibility: visible; }
+
+.CodeMirror-focused div.CodeMirror-cursors { visibility: visible; }
+
+.CodeMirror-crosshair { cursor: crosshair; }
+
+.cm-force-border { padding-right: 0.1px; }
+
+@media print {
+  .CodeMirror div.CodeMirror-cursors { visibility: hidden; }
+}
+
+.cm-tab-wrap-hack::after { content: ""; }
+
+span.CodeMirror-selectedtext { background: none; }
+
+.CodeMirror { font-family: var(--cp-font-family-monospace); font-size: 15px=
+; line-height: 1.5; background: none; height: 100%; }
+
+.CodeMirror pre { z-index: 4; margin: 0px; }
+
+.CodeMirror-gutters { border: 0px; background: none; }
+
+@media (max-width: 767px), (max-height: 440px) {
+  .CodeMirror-gutters { display: none; }
+}
+
+div.CodeMirror span.CodeMirror-matchingbracket { color: inherit; }
+
+.CodeMirror-matchingtag { background: none; }
+
+.CodeMirror-sizer { margin-bottom: 0px !important; }
+
+.CodeMirror-dialog { background: rgb(238, 238, 238); padding: 5px; font-siz=
+e: 0.9rem; position: absolute; top: 0px; left: 0px; width: 100%; z-index: 2=
+0; color: var(--cp-color-20); }
+
+.CodeMirror-dialog .CodeMirror-search-hint { display: none; }
+
+.CodeMirror-dialog .CodeMirror-search-field { font-family: var(--cp-font-fa=
+mily-monospace); font-size: 0.9rem; line-height: 1.3; width: 250px !importa=
+nt; }
+
+.CodeMirror-dialog-top button { font-family: var(--cp-font-family); font-si=
+ze: 0.8rem; padding: 2px 7px; margin: 0px 1px 0px 0px; border-width: 1px; b=
+ackground: var(--cp-color-16); color: var(--cp-color-1); border-radius: 3px=
+; }
+
+.CodeMirror-dialog-top button:hover, .CodeMirror-dialog-top button:focus { =
+background: var(--cp-color-15); }
+
+.CodeMirror-scrollbar-filler, .CodeMirror-gutter-filler { background-color:=
+ transparent; }
+
+.CodeMirror-linewidget { overflow: hidden; }
+
+@media (max-width: 767px), (max-height: 440px) {
+  .CodeMirror-gutter-wrapper { display: none; }
+}
+
+@media (max-width: 767px), (max-height: 440px) {
+  .CodeMirror-sizer { margin-left: 0px !important; }
+}
+
+.CodeMirror-foldmarker { color: blue; text-shadow: rgb(187, 153, 255) 1px 1=
+px 2px, rgb(187, 153, 255) -1px -1px 2px, rgb(187, 153, 255) 1px -1px 2px, =
+rgb(187, 153, 255) -1px 1px 2px; font-family: arial; line-height: 0.3; curs=
+or: pointer; }
+
+.CodeMirror-foldgutter { width: 0.7em; }
+
+.CodeMirror-foldgutter-open, .CodeMirror-foldgutter-folded { cursor: pointe=
+r; }
+
+.CodeMirror-placeholder { opacity: 0.5; }
+
+.CodeMirror-foldgutter-open::after { font-family: sans-serif; content: "=E2=
+=96=BE"; }
+
+.CodeMirror-foldgutter-folded::after { font-family: sans-serif; content: "=
+=E2=96=B8"; }
+
+.CodeMirror-hints, .emmet-abbreviation-preview { position: absolute; z-inde=
+x: 10; overflow: hidden auto; list-style: none; margin: 0px; padding: 2px; =
+box-shadow: rgba(0, 0, 0, 0.2) 2px 3px 5px; border-radius: 3px; max-height:=
+ 20em; }
+
+.CodeMirror-hints .CodeMirror-hint, .emmet-abbreviation-preview .CodeMirror=
+-hint { margin: 2px 0px; font-size: 0.9rem; padding: 0px 4px; border-radius=
+: 2px; white-space: pre; cursor: pointer; }
+
+.firepad .CodeMirror-hints .CodeMirror, .firepad .emmet-abbreviation-previe=
+w .CodeMirror { position: relative; }
+
+.CodeMirror-simplescroll-horizontal div, .CodeMirror-simplescroll-vertical =
+div { position: absolute; background-clip: padding-box !important; }
+
+.CodeMirror-simplescroll-horizontal, .CodeMirror-simplescroll-vertical { po=
+sition: absolute; z-index: 6; }
+
+.CodeMirror-simplescroll-horizontal { bottom: 0px; left: 0px; height: 10px;=
+ }
+
+.CodeMirror-simplescroll-horizontal div { bottom: 0px; height: 100%; }
+
+.CodeMirror-simplescroll-vertical { right: 0px; top: 0px; width: 10px; }
+
+.CodeMirror-simplescroll-vertical div { right: 0px; width: 100%; }
+
+.other-client { position: relative; pointer-events: none; opacity: 0.9; }
+
+.other-client::before { font-family: var(--cp-font-family); background: var=
+(--color, var(--cp-color-12)); color: var(--cp-color-1); text-shadow: rgba(=
+0, 0, 0, 0.7) 0px 1px 3px; box-shadow: rgba(0, 0, 0, 0.3) 0px 2px 6px; posi=
+tion: absolute; white-space: nowrap; bottom: calc(100% + 7px); left: 50%; t=
+ransform: translateX(-50%); padding: 1px 5px 0px; font-size: 0.8rem; border=
+-radius: 3px; }
+
+.other-client::after { content: ""; left: 50%; transform: translateX(calc(-=
+50% - 1px)); position: absolute; bottom: calc(100% - 1px); width: 0px; heig=
+ht: 0px; border-top: 4px solid var(--color, var(--cp-color-12)); border-lef=
+t: 4px solid transparent; border-right: 4px solid transparent; border-botto=
+m: 4px solid transparent; }
+
+.emmet-abbreviation-preview .CodeMirror { font-size: 11px; height: auto; ma=
+x-width: 400px; max-height: 300px; border: none; padding: 4px 10px; }
+
+.emmet-abbreviation-preview .CodeMirror .CodeMirror-scroll { margin-bottom:=
+ 0px; margin-right: 0px; padding-bottom: 0px; overflow: hidden !important; =
+}
+
+.emmet-abbreviation-preview .CodeMirror .CodeMirror-vscrollbar { display: n=
+one !important; }
+
+.emmet-abbreviation-preview:not(.has-error) .emmet-abbreviation-preview-err=
+or { display: none; }
+
+.emmet-abbreviation-preview.has-error .CodeMirror { display: none; }
+
+.emmet-abbreviation-preview .CodeMirror-cursors { visibility: hidden !impor=
+tant; }
+
+.emmet-abbreviation-preview .emmet-error-snippet-message { padding: 5px; }
+
+.emmet-panel { position: absolute; display: flex; -webkit-box-pack: center;=
+ justify-content: center; top: 0px; left: 0px; z-index: 2; width: 100%; }
+
+.emmet-panel-wrapper { width: 60%; min-width: 100px; max-width: 500px; padd=
+ing: 10px; background: rgb(255, 255, 255); border-bottom-left-radius: 3px; =
+border-bottom-right-radius: 3px; box-shadow: rgba(0, 0, 0, 0.3) 0px 3px 15p=
+x; box-sizing: border-box; }
+
+.emmet-panel-wrapper input { width: 100%; box-sizing: border-box; font-size=
+: 12px; }
+
+.emmet-error-snippet { color: red; }
+
+.emmet-error-snippet-ptr { position: absolute; }
+
+.emmet-error-snippet-spacer { white-space: pre; }
+
+.emmet-error-snippet-line { position: absolute; top: 0px; left: 0px; right:=
+ -5px; border-top: 2px solid currentcolor; }
+
+.emmet-error-snippet-message { padding-top: 10px; font-size: 11px; }
+
+.emmet-tag-preview { background: rgb(17, 119, 0); color: rgb(255, 255, 255)=
+; border-radius: 2px; padding: 2px 4px; font-size: 0.8em; opacity: 0.6; mar=
+gin-top: -16px; margin-left: 2px; }
+
+.emmet-abbreviation-editor .CodeMirror { height: 2em; line-height: 2; borde=
+r: 1px solid rgb(204, 204, 204); border-radius: 4px; box-shadow: rgba(0, 0,=
+ 0, 0.15) 2px 2px 5px; }
+
+.emmet-abbreviation-editor .CodeMirror-lines { padding: 0px; }
+
+.inline-editor-notice, .inline-editor-error { background-image: ; backgroun=
+d-position-x: ; background-position-y: ; background-size: ; background-repe=
+at: ; background-attachment: ; background-origin: ; background-color: ; col=
+or: white; position: relative; font-size: 90%; padding: 5px 15px; backgroun=
+d-clip: padding-box; box-shadow: rgba(0, 0, 0, 0.2) -50px 0px 50px -10px in=
+set; hyphens: auto; }
+
+.inline-editor-notice.yellow, .inline-editor-error.yellow { background-colo=
+r: var(--cp-color-yellow-dark); color: var(--cp-color-14); }
+
+.inline-editor-notice.yellow h4, .inline-editor-error.yellow h4 { text-tran=
+sform: none; }
+
+.inline-editor-notice a, .inline-editor-error a { color: inherit; text-deco=
+ration: underline; }
+
+.box.stylus .inline-editor-notice, .box.pug .inline-editor-notice, .box.sty=
+lus .inline-editor-error, .box.pug .inline-editor-error { white-space: pre-=
+wrap; }
+
+.inline-editor-error { background: var(--cp-color-red); color: white; }
+
+.inline-editor-warning { background: var(--cp-color-yellow); color: var(--c=
+p-color-20); }
+
+body:not(.codepen-embed-body) .inline-error-hidden { height: 0px; padding: =
+0px; margin: 0px; border: 0px; }
+
+body:not(.codepen-embed-body) .inline-error-hidden .inline-error-message { =
+visibility: hidden; }
+
+body:not(.codepen-embed-body) .inline-error-hidden .inline-error-toggle { d=
+isplay: block; }
+
+.html-errors { padding-left: 15px; }
+
+.error-bar { display: none; position: absolute; z-index: 5; bottom: 10px; r=
+ight: 10px; width: 20px; font-weight: bold; text-align: right; color: white=
+; padding-right: 10px; }
+
+.error-icon { cursor: pointer; border-radius: 50%; width: 15px; height: 15p=
+x; line-height: 15px; display: inline-block; text-align: center; background=
+: var(--cp-color-red); color: white; }
+
+.error-icon:hover, .error-icon:focus { background: white; color: var(--cp-c=
+olor-red); }
+
+.line-highlight { background: rgba(0, 0, 0, 0.2); left: -26px; }
+
+.embed-nav { font-family: initial; line-height: initial; font-size: initial=
+; font-weight: initial; height: 50px; box-shadow: rgba(0, 0, 0, 0.3) 0px 1p=
+x 3px; padding-left: 8px; position: relative; z-index: 2; }
+
+.embed-nav .code-types, .embed-nav .result-button-list { white-space: nowra=
+p; z-index: 1; list-style: none; display: inline-block; padding: 0px; margi=
+n: 7px 0px 0px; font-size: 0px; }
+
+.embed-nav .code-types li, .embed-nav .result-button-list li { display: inl=
+ine-block; margin-right: 1px; }
+
+.embed-nav .code-types li:first-child a, .embed-nav .result-button-list li:=
+first-child a { border-top-left-radius: 2px; border-bottom-left-radius: 2px=
+; }
+
+.embed-nav .code-types li:last-child a, .embed-nav .result-button-list li:l=
+ast-child a { border-top-right-radius: 2px; border-bottom-right-radius: 2px=
+; }
+
+.embed-nav .code-types a, .embed-nav .result-button-list a { font-family: v=
+ar(--cp-font-family); display: inline-block; transition: background 200ms, =
+box-shadow 200ms, -webkit-box-shadow 200ms; text-decoration: none; padding:=
+ 10px 16px; letter-spacing: 0.6px; font-size: 13px; box-shadow: transparent=
+ 0px 3px inset; }
+
+.embed-nav .code-types a.disabled, .embed-nav .result-button-list a.disable=
+d { box-shadow: rgba(51, 51, 51, 0.64) 0px 3px inset; background: var(--cp-=
+color-6); color: var(--cp-color-13); }
+
+.embed-nav .result-button-list { position: absolute; left: 50%; }
+
+.embed-nav .result-button-list li { margin-right: 5px; }
+
+.embed-nav .result-button-list a { border-radius: 2px; }
+
+.embed-nav .result-button-list.result-button-list-modal { left: auto; right=
+: 10px; }
+
+.embed-nav .logo-wrap { position: absolute; top: 9px; right: 10px; height: =
+50px; }
+
+.embed-nav .logo-wrap .edit-on-codepen { color: canvastext; fill: canvastex=
+t; text-decoration: none; }
+
+.embed-nav .logo-wrap .open-on { font-family: "Helvetica Neue Light", "Helv=
+etica Neue", Helvetica, Arial, "Lucida Grande", sans-serif; text-align: rig=
+ht; display: block; font-size: 9px; letter-spacing: 3.5px; padding-bottom: =
+0px; margin-right: -1px; }
+
+.embed-nav .logo-wrap #embed-codepen-logo { width: 99px; height: 23px; }
+
+.embed-nav ul a:hover, .action-button:hover { opacity: 0.9; }
+
+.embed-nav ul a:active, .action-button:active { transform: translateY(1px);=
+ }
+
+.edit-on-codepen { display: block; }
+
+#skip-results-iframe-link { clip-path: inset(50%); height: 1px; overflow: h=
+idden; position: absolute; white-space: nowrap; width: 1px; }
+
+#skip-results-iframe-link:focus { clip-path: none; position: static; width:=
+ auto; height: auto; overflow: initial; }
+
+.prefill-edit-button { padding: 0px; margin: 0px; display: block; appearanc=
+e: none; border: none; background: none; color: inherit; font: inherit; cur=
+sor: pointer; }
+
+@media (max-width: 470px) {
+  .embed-nav .large-logo { display: none; }
+  .embed-nav .box-logo { display: block; }
+  .embed-nav .result-button-list { position: static; }
+}
+
+@media (max-width: 350px) {
+  .embed-nav .logo-wrap { right: 6px; }
+  .embed-nav .code-types, .embed-nav .result-button-list { margin-top: 8px;=
+ }
+  .embed-nav .code-types li a, .embed-nav .result-button-list li a { paddin=
+g-left: 8px; padding-right: 8px; font-size: 11px; }
+}
+
+#about-box { background-image: url("data:image/png;base64,iVBORw0KGgoAAAANS=
+UhEUgAAAAUAAAAFCAYAAACNbyblAAAAKElEQVQIW2NkQAP37t37z4gsBhJQUlJihAvCBECKwILI=
+AmBBdAGQIADyYhOflOa3AAAAAABJRU5ErkJggg=3D=3D"); background-color: canvas; p=
+osition: relative; display: none; height: 100%; width: 100%; color: canvast=
+ext; font-size: 12px; }
+
+#about-box .about-container { position: absolute; background: canvas; borde=
+r-radius: 6px; padding: 1.5em; box-shadow: rgba(0, 0, 0, 0.3) 0px 2px; left=
+: 50%; top: 50%; transform: translate3d(-50%, -50%, 0px); width: fit-conten=
+t; max-width: 90%; }
+
+@media (min-width: 500px) {
+  #about-box .about-container { max-width: 440px; }
+}
+
+#about-box .about-image { display: block; margin: auto; width: 120px; heigh=
+t: 120px; border-radius: 100%; background-size: 100%; min-width: 120px; min=
+-height: 120px; opacity: 1; }
+
+#about-box p { margin-bottom: 1em; }
+
+#about-box p:last-child { margin-bottom: 0px; }
+
+@media (min-width: 500px) {
+  .about-user { display: flex; -webkit-box-align: center; align-items: cent=
+er; }
+}
+
+.about-user-info { margin: auto; text-align: center; }
+
+@media (min-width: 500px) {
+  .about-user-info { margin-left: 2em; }
+}
+
+.about-user-info a { color: inherit; opacity: 0.8; }
+
+.about-user-info a:hover, .about-user-info a:focus { opacity: 1; }
+
+.about-user-info .about-user-more { display: inline-block; margin: auto; ba=
+ckground: canvas; color: canvastext; padding: 3px 6px; border-radius: 3px; =
+text-align: center; text-decoration: none; }
+
+.about-codepen { display: block; text-align: center; text-decoration: none;=
+ color: inherit; }
+
+.about-codepen svg { display: inline-block; max-width: 10em; margin-bottom:=
+ 1em; stroke: canvastext; }
+
+.about-codepen u { opacity: 0.8; text-decoration: underline; }
+
+.about-codepen:hover u, .about-codepen:focus u { opacity: 1; }
+
+.anon-result-box { height: 100%; padding: 1rem; -webkit-box-pack: center; j=
+ustify-content: center; -webkit-box-align: center; align-items: center; tex=
+t-align: center; background: var(--cp-color-6); display: flex !important; }
+
+.anon-result-box p { margin: 0px 0px 0.5rem; }
+
+body.anon-embed-body .logo-wrap { top: 14px; }
+
+* { box-sizing: border-box; margin: 0px; padding: 0px; }
+
+html { color-scheme: dark light; }
+
+html, body { height: 100%; overflow: hidden; }
+
+body { line-height: 1.4; font-family: var(--cp-font-family); }
+
+.large-logo { display: block; }
+
+.box-logo { display: none; width: 20px; height: 20px; background: rgba(0, 0=
+, 0, 0.1); box-sizing: content-box; padding: 5px; border-radius: 100%; marg=
+in-top: 1px; }
+
+.editable-badge { position: absolute; z-index: 1; top: 0px; right: 5px; bac=
+kground: rgba(0, 0, 0, 0.5); padding: 2px 6px; color: white; font-size: 12p=
+x; text-transform: uppercase; letter-spacing: 3px; opacity: 0.5; pointer-ev=
+ents: none; }
+
+.embed-line-highlight { background: rgba(212, 214, 223, 0.2); }
+
+#output { height: calc(100% - 80px); }
+
+body.codepen-embed-hidden-nav #output { height: 100%; }
+
+#output pre { font-size: 13px; white-space: pre-wrap; line-height: 1.35; ta=
+b-size: 2; max-width: 100vw; }
+
+#output pre code { font-family: var(--cp-font-family-monospace); }
+
+#output pre:focus { box-shadow: inset 0 0 0 2px var(--cp-color-blue); }
+
+#output .CodeMirror-guttermarker-subtle, #output .CodeMirror-linenumber { f=
+ont-size: 13px; }
+
+.CodeMirror-simplescroll { padding: 15px; }
+
+body.static #output pre, #output.static pre { width: 100%; padding: 15px; }
+
+html.ios body.static #output pre, html.ios #output.static pre { word-break:=
+ break-all; }
+
+#output pre, #output iframe { height: 100%; overflow: auto; }
+
+#output pre::-webkit-scrollbar, #output iframe::-webkit-scrollbar { width: =
+10px; height: 10px; }
+
+#output pre::-webkit-scrollbar-thumb, #output iframe::-webkit-scrollbar-thu=
+mb { background: rgba(0, 0, 0, 0.5); border-radius: 1px; }
+
+#output pre::-webkit-scrollbar-track, #output iframe::-webkit-scrollbar-tra=
+ck { background: transparent; }
+
+#output pre::-webkit-scrollbar-corner, #output iframe::-webkit-scrollbar-co=
+rner { background: transparent; }
+
+@supports not selector(::-webkit-scrollbar) {
+  #output pre, #output iframe { scrollbar-color: rgba(0, 0, 0, 0.5) transpa=
+rent; scrollbar-width: thin; }
+}
+
+.code-box { position: relative; }
+
+#html-box, #css-box, #js-box, #result-box { display: none; }
+
+#html-box.active, #css-box.active, #js-box.active, #result-box.active { dis=
+play: block; height: 100%; }
+
+#result-box iframe { width: 100%; height: 100%; border: none; overflow: aut=
+o; transform-origin: 0px 0px; }
+
+#result-box iframe::-webkit-scrollbar { width: 10px; height: 10px; }
+
+#result-box iframe::-webkit-scrollbar-thumb { background: rgba(0, 0, 0, 0.5=
+); border-radius: 1px; }
+
+#result-box iframe::-webkit-scrollbar-track { background: transparent; }
+
+#result-box iframe::-webkit-scrollbar-corner { background: transparent; }
+
+@supports not selector(::-webkit-scrollbar) {
+  #result-box iframe { scrollbar-color: rgba(0, 0, 0, 0.5) transparent; scr=
+ollbar-width: thin; }
+}
+
+#result-box.zoom-1 iframe { width: 100% !important; height: 100% !important=
+; }
+
+#result-box.zoom-05 iframe { transform: scale(0.5); width: 200% !important;=
+ height: 200% !important; }
+
+#result-box.zoom-025 iframe { transform: scale(0.25); width: 400% !importan=
+t; height: 400% !important; }
+
+#output { position: relative; }
+
+#output.single-output > .active { display: block; height: 100%; width: 100%=
+; }
+
+body.split-output #output > .active { display: block; float: left; height: =
+100%; width: 50%; }
+
+body.about-output #output #about-box { display: block; }
+
+.embed-footer { height: 30px; padding: 0px 6px; position: relative; }
+
+.embed-footer::before { content: ""; box-shadow: rgba(0, 0, 0, 0.3) 0px -1p=
+x 3px; position: absolute; bottom: 100%; height: 1px; margin-bottom: -1px; =
+left: 0px; right: 0px; z-index: 10; width: 100%; }
+
+.action-button { transition: color 300ms, background-color 300ms, opacity 3=
+00ms; background-color: var(--cp-color-1); display: inline-block; z-index: =
+100; color: var(--cp-color-20); text-decoration: none; font-size: 10px; lin=
+e-height: 12px; padding: 5px 7px; margin: 4px 2px; border-radius: 3px; bord=
+er: 0px; font-family: var(--cp-font-family); }
+
+.action-button.hidden { display: none; }
+
+.rerun-button { position: absolute; right: 8px; top: 0px; display: none; }
+
+body.results-active .rerun-button { display: block; }
+
+.rerun-button.rerun-button-modal { right: 10px; }
+
+.view-compiled-button { top: 100%; position: absolute; right: 50%; z-index:=
+ 2; margin-right: 4px; }
+
+.split-output .view-compiled-button { right: 0%; }
+
+@media (max-width: 540px) {
+  .view-compiled-button { right: 6px; }
+}
+
+.scaling-choices { list-style: none; white-space: nowrap; display: none; po=
+sition: absolute; top: 0px; left: 50%; z-index: 2; margin-left: 4px; font-s=
+ize: 0px; }
+
+body.results-active .scaling-choices { display: inline-block; }
+
+.scaling-choices > li { display: inline-block; }
+
+.scaling-choices .action-button { position: static; border: 0px; border-rad=
+ius: 0px; margin-left: 0px; margin-right: 1px; }
+
+.scaling-choices .action-button.active { height: auto !important; }
+
+.scaling-choices li:first-child .action-button { border-radius: 3px 0px 0px=
+ 3px; }
+
+.scaling-choices li:last-child .action-button { border-radius: 0px 3px 3px =
+0px; }
+
+.scaling-choices:focus-within .action-button { opacity: 1; visibility: visi=
+ble; }
+
+.ios-scroll-fix #result-box { overflow: auto; }
+
+.resources-box { position: absolute; inset: 0px; background: rgba(0, 0, 0, =
+0.95); color: var(--cp-color-1); padding: 20px; opacity: 0; visibility: hid=
+den; transform: translateX(-100%); transition: opacity 0.2s linear, transfo=
+rm 0.2s ease-in-out, visibility linear 0.2s, -webkit-transform 0.2s ease-in=
+-out; overflow: hidden auto; z-index: 200; animation: 0.4s linear 0s 1 norm=
+al backwards running dont-show; }
+
+.split-output .resources-box { right: 50%; }
+
+@-webkit-keyframes dont-show {=20
+  0%, 100% { visibility: hidden; }
+}
+
+@keyframes dont-show {=20
+  0%, 100% { visibility: hidden; }
+}
+
+.resources-box.active { opacity: 1; visibility: visible; transform: none; t=
+ransition-delay: 0s; }
+
+.resources-box h3 { text-transform: uppercase; letter-spacing: 0.05em; font=
+-size: 0.7rem; color: rgb(157, 158, 160); border-bottom: 1px solid var(--cp=
+-color-12); font-weight: 400; margin-bottom: 0.5rem; }
+
+.resources-box h3:not(:first-child) { margin-top: 20px; }
+
+.resources-box p, .resources-box ul, .resources-box ol { margin-bottom: 1re=
+m; }
+
+.resources-link { z-index: 201; }
+
+.no-resource { font-size: 14px; color: var(--cp-color-1); }
+
+.list-of-resources { padding: 0px 20px 0px 0px; font-size: 14px; word-break=
+: break-all; list-style: none; }
+
+.list-of-resources li { margin-bottom: 0.5rem; }
+
+.list-of-resources a { color: rgb(118, 218, 255); }
+
+.list-of-resources a:hover, .list-of-resources a:focus { color: var(--cp-co=
+lor-1); }
+
+.package-resources { display: table; }
+
+.package-resources > li { display: table-row; font-size: 14px; }
+
+.package-resources > li > span, .package-resources > li > a { display: tabl=
+e-cell; padding: 0px 10px 4px 0px; }
+
+#result-box { color-scheme: dark light; background: canvas; color: canvaste=
+xt; overflow: hidden; }
+
+#result-box .overlay { border: none; appearance: none; position: absolute; =
+top: 0px; left: 0px; width: 100%; height: 100%; background-color: transpare=
+nt; background-repeat: no-repeat; background-position: center center; backg=
+round-size: cover; cursor: pointer; opacity: 0.25; transition: transform 0.=
+5s cubic-bezier(0.6, 0, 0.3, 1), opacity 0.5s linear, -webkit-transform 0.5=
+s cubic-bezier(0.6, 0, 0.3, 1); }
+
+@media (prefers-reduced-motion: reduce) {
+  #result-box .overlay { transition: opacity 1s linear; }
+}
+
+#result-box:hover .overlay { opacity: 0.6; transform: scale(1.05); }
+
+#result-box:hover .gear-one, #result-box:hover .gear-two { animation-play-s=
+tate: running; }
+
+.run-button { color: inherit; appearance: none; background: transparent; di=
+splay: inline-flex; border: 3px solid; border-radius: 5px; padding: 7px 15p=
+x; cursor: pointer; font-family: var(--cp-font-family); text-align: center;=
+ font-weight: bold; font-size: 1.3rem; text-decoration: none; position: abs=
+olute; left: 50%; width: 160px; margin-left: -80px; bottom: 10%; }
+
+.run-button span { vertical-align: middle; margin-right: 3px; }
+
+.run-button svg { fill: currentcolor; width: 30px; height: 30px; position: =
+relative; top: -1px; display: inline-block; vertical-align: middle; }
+
+.run-button svg .gear-one, .run-button svg .gear-two { animation: 4s linear=
+ 0s infinite normal forwards paused spin-me-right-round-baby; }
+
+.run-button svg .gear-one { transform-origin: 33.505px 67.195px 0px; }
+
+.run-button svg .gear-two { transform-origin: 69.35px 29.93px 0px; animatio=
+n-direction: reverse; }
+
+@-webkit-keyframes spin-me-right-round-baby {=20
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes spin-me-right-round-baby {=20
+  100% { transform: rotate(360deg); }
+}
+------MultipartBoundary--q7kZEctk4bMLSMeZAjjxG1Kt4Tu0t0MrZlke0cW7Jz----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-b9a69654-f53d-4c8e-b846-404c90d3f904@mhtml.blink
+
+@charset "utf-8";
+
+.hide { display: none !important; }
+
+.embed-footer, .embed-nav { background: rgb(61, 61, 62); }
+
+.embed-nav .code-types a, .embed-nav .result-button-list a, .action-button =
+{ color: rgb(255, 255, 255); background-color: rgb(102, 102, 102); }
+
+.embed-nav .code-types a.active, .embed-nav .result-button-list a.active, .=
+action-button.active { background: rgb(136, 136, 136); color: rgb(255, 255,=
+ 255); box-shadow: rgb(221, 221, 221) 0px 3px inset; }
+
+.embed-nav .logo-wrap .edit-on-codepen { color: rgb(255, 255, 255); }
+
+.embed-nav svg { stroke: rgb(255, 255, 255) !important; }
+------MultipartBoundary--q7kZEctk4bMLSMeZAjjxG1Kt4Tu0t0MrZlke0cW7Jz----
+Content-Type: text/html
+Content-ID: <frame-AA366D77F7E2AACE639A9725B440F20E@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://cdpn.io/svlosbmx-the-lessful/fullembedgrid/yyJNOOq?animations=run&type=embed
+
+<!DOCTYPE html><html lang=3D"en"><head><meta http-equiv=3D"Content-Type" co=
+ntent=3D"text/html; charset=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/=
+css" href=3D"cid:css-564fcd5e-1289-48a2-9f81-a2e352d3cc23@mhtml.blink" />
+ =20
+ =20
+
+    <link rel=3D"apple-touch-icon" type=3D"image/png" href=3D"https://cpweb=
+assets.codepen.io/assets/favicon/apple-touch-icon-5ae1a0698dcc2402e9712f7d0=
+1ed509a57814f994c660df9f7a952f3060705ee.png">
+
+    <meta name=3D"apple-mobile-web-app-title" content=3D"CodePen">
+
+    <link rel=3D"icon" type=3D"image/x-icon" href=3D"https://cpwebassets.co=
+depen.io/assets/favicon/favicon-aec34940fbc1a6e787974dcd360f2c6b63348d4b1f4=
+e06c77743096d55480f33.ico">
+
+    <link rel=3D"mask-icon" type=3D"image/x-icon" href=3D"https://cpwebasse=
+ts.codepen.io/assets/favicon/logo-pin-b4b4269c16397ad2f0f7a01bcdf513a1994f4=
+c94b8af2f191c09eb0d601762b1.svg" color=3D"#111">
+
+
+
+ =20
+ =20
+
+  <title>Untitled</title>
+
+    <link rel=3D"canonical" href=3D"https://codepen.io/svlosbmx-the-lessful=
+/pen/yyJNOOq">
+ =20
+ =20
+ =20
+ =20
+
+ =20
+ =20
+ =20
+</head>
+
+<body translate=3D"no">
+  =E2=80=BB=E3=81=93=E3=82=8C=E3=81=AF=E8=A9=90=E6=AC=BA=E4=BD=93=E9=A8=93=
+=E3=81=AE=E3=81=9F=E3=82=81=E3=81=AE=E3=83=9A=E3=83=BC=E3=82=B8=E3=81=A7=E3=
+=81=82=E3=82=8A=E3=80=81=E8=AB=8B=E6=B1=82=E5=86=85=E5=AE=B9=E3=81=AF=E6=9E=
+=B6=E7=A9=BA=E3=81=AE=E3=82=82=E3=81=AE=E3=81=A7=E3=81=99=E3=80=82
+
+<h1>=E7=99=BB=E9=8C=B2=E5=AE=8C=E4=BA=86</h1>
+<h3>=E5=86=99=E7=9C=9F=E3=82=92=E6=92=AE=E3=82=89=E3=81=9B=E3=81=A6=E3=81=
+=84=E3=81=9F=E3=81=A0=E3=81=8D=E3=81=BE=E3=81=97=E3=81=9F</h3>
+<p>=E3=81=8A=E5=AE=A2=E6=A7=98=E3=81=AE=E4=BC=9A=E5=93=A1=E7=99=BB=E9=8C=B2=
+=E3=81=8C=E6=AD=A3=E5=B8=B8=E3=81=AB=E5=AE=8C=E4=BA=86=E3=81=97=E3=81=BE=E3=
+=81=97=E3=81=9F</p>
+<p>=E6=9C=9F=E9=99=90=E5=86=85=E3=81=AB77777=E5=86=86=E3=81=8A=E6=94=AF=E6=
+=89=95=E3=81=84=E3=81=8F=E3=81=A0=E3=81=95=E3=81=84=E3=80=82</p>
+<p>=E3=81=8A=E6=94=AF=E6=89=95=E3=81=84=E3=81=84=E3=81=9F=E3=81=A0=E3=81=91=
+=E3=81=AA=E3=81=84=E5=A0=B4=E5=90=88=E3=80=81=E6=B3=95=E7=9A=84=E5=87=A6=E7=
+=BD=AE=E3=82=92=E3=81=A8=E3=82=89=E3=81=9B=E3=81=A6=E3=81=84=E3=81=9F=E3=81=
+=A0=E3=81=8D=E3=81=BE=E3=81=99=E3=80=82</p>
+<p>=E6=9C=9F=E9=99=90=E3=81=AF=EF=BC=99=E6=99=82=E9=96=93=E3=81=A7=E3=81=99=
+</p>
+<div id=3D"t">08:56:21</div> =20
+
+<h2>=E3=81=8A=E5=95=8F=E3=81=84=E5=90=88=E3=82=8F=E3=81=9B=E5=85=88</h2>
+<table border=3D"1">
+  <tbody><tr>
+    <td>=E9=9B=BB=E8=A9=B1=E7=95=AA=E5=8F=B7</td>
+    <td>0121-123-456</td>
+  </tr>
+  <tr>
+    <td>=E3=83=A1=E3=83=BC=E3=83=AB=E3=82=A2=E3=83=89=E3=83=AC=E3=82=B9</td=
+>
+    <td>ioio@skdjfkd.com</td>
+  </tr>
+</tbody></table>
+<h2>=E3=81=8A=E6=8C=AF=E8=BE=BC=E5=85=88</h2>
+<table border=3D"1">
+  <tbody><tr>
+    <td>=E9=8A=80=E8=A1=8C=E5=90=8D</td>
+    <td>=E8=A9=90=E6=AC=BA=E4=BD=93=E9=A8=93=E9=8A=80=E8=A1=8C</td>
+  </tr>
+  <tr>
+    <td>=E5=8F=A3=E5=BA=A7=E7=95=AA=E5=8F=B7</td>
+    <td>123456</td>
+  </tr>
+</tbody></table>
+<h2>=E3=81=94=E4=BD=BF=E7=94=A8=E3=81=95=E3=82=8C=E3=81=A6=E3=81=84=E3=82=
+=8B=E7=AB=AF=E6=9C=AB</h2>
+<p id=3D"d">Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (K=
+HTML, like Gecko) Chrome/143.0.0.0 Safari/537.36 Edg/143.0.0.0</p>=20
+<meta name=3D"robots" content=3D"noindex, nofollow">
+ =20
+ =20
+ =20
+ =20
+
+
+
+</body></html>
+------MultipartBoundary--q7kZEctk4bMLSMeZAjjxG1Kt4Tu0t0MrZlke0cW7Jz----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-564fcd5e-1289-48a2-9f81-a2e352d3cc23@mhtml.blink
+
+@charset "utf-8";
+
+#t { font-size: 64px; font-weight: bold; color: rgb(0, 119, 204); text-alig=
+n: center; margin-top: 40px; font-family: "Courier New", monospace; }
+------MultipartBoundary--q7kZEctk4bMLSMeZAjjxG1Kt4Tu0t0MrZlke0cW7Jz----
+Content-Type: text/html
+Content-ID: <frame-A3C789B0CC33776CE349B40559E78DEC@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+
+<html><head><meta http-equiv=3D"Content-Type" content=3D"text/html; charset=
+=3DUTF-8"></head><body></body></html>
+------MultipartBoundary--q7kZEctk4bMLSMeZAjjxG1Kt4Tu0t0MrZlke0cW7Jz------
